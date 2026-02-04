@@ -1,0 +1,9 @@
+ void executeGradeReport(double score) {
+    if (validateScore(score) == false) {
+        System.out.println("Invalid score");
+        return;
+    } else {
+        char grade = calculateLetterGrade(score);
+        displayPerformanceMessage(grade);
+    }
+}
